@@ -1,6 +1,6 @@
 import './App.css';
 // import { useState } from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import ScrollToTop from './components/ScrollToTop/ScrollToTop.jsx';
 import Home from './pages/Home/Home';
 import WhatWeFund from './pages/AboutUs/WhatWeFund/WhatWeFund.jsx';
@@ -9,7 +9,6 @@ import WhatWeDontFund from './pages/AboutUs/WhatWeDontFund/WhatWeDontFund.jsx';
 import FundingRecipients from './pages/AboutUs/FundingRecipients/FundingRecipients.jsx';
 import InTheNews from './pages/AboutUs/InTheNews/InTheNews.jsx';
 import AboutViolaAndJulius from './pages/OurTeam/AboutViolaAndJulius/AboutViolaAndJulius.jsx';
-import BecomeBoardMember from './pages/OurTeam/BecomeBoardMember/BecomeBoardMember.jsx';
 import PartnersAndResources from './pages/PartnersAndResources/PartnersAndResources.jsx';
 import FoundationStaff from './pages/OurTeam/FoundationStaff/FoundationStaff.jsx';
 // import MemorabiliaPage from './pages/Memorabilia/MemorabiliaPage.jsx';
@@ -32,7 +31,7 @@ function App() {
           <Route path="/FundingRecipients" element={<FundingRecipients />} />
           <Route path="/InTheNews" element={<InTheNews />} />
           <Route path="/AboutViolaAndJulius" element={<AboutViolaAndJulius />} />
-          <Route path="/BecomeBoardMember" element={<BecomeBoardMember />} />
+          <Route path="/BecomeBoardMember" element={<Navigate to="/" replace />} />
           <Route path="/PartnersAndResources" element={<PartnersAndResources />} />
           <Route path="/FoundationStaff" element={<FoundationStaff />} />
           {/* <Route path="/memorabilia" element={<MemorabiliaPage />} /> */}
