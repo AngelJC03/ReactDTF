@@ -176,7 +176,6 @@ function Footer() {
       <li className="column-name">Our Team</li>
       <li><Link to="/AboutViolaAndJulius">About Viola And Julius</Link></li>
       <li><Link to="/FoundationStaff">Foundation Staff</Link></li>
-      <li><Link to="/BecomeBoardMember">Become a Board Member</Link></li>
     </ul>
 
     <ul className="footer-column">

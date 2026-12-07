@@ -96,7 +96,6 @@ function Navbar() {
               <ul className={`dropdown-menu ${activeMenu === 'ourTeam' ? 'show' : ''}`} role="menu">
                 <li role="menuitem"><Link to="/AboutViolaAndJulius" className="dropdown-link">About Viola and Julius</Link></li>
                 <li role="menuitem"><Link to="/FoundationStaff" className="dropdown-link">Foundation Staff</Link></li>
-                <li role="menuitem"><Link to="/BecomeBoardMember" className="dropdown-link">Become a Board Member</Link></li>
               </ul>
             </li>
 

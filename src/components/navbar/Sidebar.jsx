@@ -30,7 +30,6 @@ function Sidebar({ isOpen, onClose }) {
       submenu: [
         { label: 'About Viola and Julius', path: '/AboutViolaAndJulius' },
         { label: 'Foundation Staff', path: '/FoundationStaff' },
-        { label: 'Become a Board Member', path: '/BecomeBoardMember' },
       ],
     },
     {
