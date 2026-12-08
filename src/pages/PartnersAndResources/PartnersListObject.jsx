@@ -25,15 +25,6 @@ function PartnersListObject() {
                           Housing, counseling, and education for individuals impacted by domestic violence.
                         </span>
                       </li>
-                      <li>
-                        <img src={DavisTennonLogo} alt="Davis-Tennon Foundation Logo" />
-                        <span>
-                          <a href="https://www.shriyoga.org/" target="_blank" rel="noreferrer">
-                            SHRI Yoga:
-                          </a>{" "}
-                          Nonprofit yoga outreach serving diverse, underserved populations across Rhode Island through inclusive, accessible programs.
-                        </span>
-                      </li>
                     </ul>
         
                     <h1>Housing Assistance</h1>

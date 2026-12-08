@@ -1,5 +1,4 @@
 import ricadvLogo from '../../assets/images/partner-photos/ricadv.png';
-import shriLogo from '../../assets/images/partner-photos/SHRI.webp';
 import nonviolenceLogo from '../../assets/images/partner-photos/NONVIOLENCE_INSTITUTE.avif';
 import projectGoalLogo from '../../assets/images/partner-photos/PGATHLETES.avif';
 import threeRootsLogo from '../../assets/images/partner-photos/3roots-logo.svg';
@@ -46,13 +45,6 @@ export const partnerSpotlights = [
     image: threeRootsLogo,
     outcome: 'Placeholder outcome for a community-centered partner supporting local families.',
     focus: 'Community resources and neighborhood support',
-  },
-  {
-    id: 'shri-access',
-    name: 'Shri Foundation',
-    image: shriLogo,
-    outcome: 'Provided wellness programming to 900 community members facing barriers to care.',
-    focus: 'Food access, wellness, and community healing',
   },
   {
     id: 'gcri-family-support',
