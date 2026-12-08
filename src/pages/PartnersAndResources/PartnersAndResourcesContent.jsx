@@ -18,7 +18,6 @@ import LearningCommunityLogo from '../../assets/images/partner-photos/LCSCHOOL.w
 import NewportMentalHealthLogo from '../../assets/images/partner-photos/NMH.webp';
 import NonviolenceInstituteLogo from '../../assets/images/partner-photos/NONVIOLENCE_INSTITUTE.avif';
 import ProjectGoalLogo from '../../assets/images/partner-photos/PGATHLETES.avif';
-import ShriLogo from '../../assets/images/partner-photos/SHRI.webp';
 import TidesFamilyServicesLogo from '../../assets/images/partner-photos/TFS.jpg';
 import PartnersListObject from './PartnersListObject.jsx';
 import CommunityPartnersPhoto from '../../assets/images/home-page-photos/hero_photo2.jpg';
@@ -85,11 +84,6 @@ const partnerLogos = [
     href: 'https://www.projectgoal.org/',
     src: ProjectGoalLogo,
     alt: 'Project GOAL Logo',
-  },
-  {
-    href: 'https://www.shriyoga.org/',
-    src: ShriLogo,
-    alt: 'SHRI Logo',
   },
   {
     href: 'https://www.tidesfs.org/',

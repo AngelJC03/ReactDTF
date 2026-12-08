@@ -34,12 +34,6 @@ const recipients = [
       "https://www.facebook.com/people/Central-Falls-Square-Mile-Club/61553554014458/?_rdr",
   },
   {
-    "name": "Shri Foundation / Segue-Mary Alice Davis Food Pantry",
-    "amount": "$75,000",
-    "content": "Funds support pantry operations to better serve the Blackstone Valley community by increasing staff capacity and adding an extra day of service for food, resources, and community assistance.",
-    "website": "https://shri-foundation.org/"
-  },
-  {
     "name": "RI Coalition to End Homelessness",
     "amount": "$25,000",
     "content": "Provides staff and operational support focused on increasing professional development opportunities and strengthening homelessness prevention efforts across Rhode Island.",
